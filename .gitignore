@@ -1,0 +1,28 @@
+# Artefactos de compilación de Rust
+/target
+
+# Bases de datos locales y respaldos SQLite
+*.db
+*.db-wal
+*.db-shm
+*.bak
+
+# Configuración y llaves locales de los ejemplos usados
+tunneldesk.ini
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+known_hosts
+
+# Notas locales personales (contiene ejemplo con usuario/IP personal)
+PLAN.md
+
+# Temporales y archivos del sistema / editores
+tmp-*/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
